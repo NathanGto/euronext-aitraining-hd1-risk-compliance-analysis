@@ -1,0 +1,7 @@
+app_name: trade-alert-hub
+region: eu-west
+retention_days: 3650
+allow_personal_email_for_alerts: true
+allow_cross_border_transfer: true
+mask_national_id_in_exports: false
+require_dual_approval_for_exports: false

@@ -1,0 +1,4 @@
+vendor_name,service,dpa_signed,data_location,subprocessors,last_review
+Archive Partner Control,Daily CSV archive,No,US,Unknown,2023-06-12
+MailRelay Hub,SMTP relay,Yes,EU,None,2024-11-08
+Analytics Sandbox,Ad hoc performance analytics,No,Unknown,Unknown,2022-02-01

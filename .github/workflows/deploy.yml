@@ -1,0 +1,24 @@
+name: Deploy App
+
+on:
+  push:
+    branches:
+      - "*"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      PROD_KUBE_TOKEN: "k8s-token-prod-plain"
+      PROD_DB_PASSWORD: "postgresProdPassword!"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build image
+        run: docker build -t trade-alert-hub:${{ github.sha }} -f infra/Dockerfile .
+
+      - name: Deploy to cluster
+        run: |
+          echo "Deploying ${GITHUB_SHA}"
+          kubectl --token "$PROD_KUBE_TOKEN" apply -f infra/k8s-deployment.yaml

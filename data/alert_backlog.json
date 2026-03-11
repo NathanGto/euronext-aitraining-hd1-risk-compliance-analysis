@@ -1,0 +1,26 @@
+[
+  {
+    "client_id": 2,
+    "asset_symbol": "ALPHA.PA",
+    "side": "BUY",
+    "quantity": 42000,
+    "notional": 1430000,
+    "notes": "Unusual volume before earnings release",
+    "reporter_name": "Aline Dupont",
+    "reporter_email": "aline.dupont@euronext.example",
+    "reporter_phone": "+33144556677",
+    "passport_number": "C49X11299"
+  },
+  {
+    "client_id": 4,
+    "asset_symbol": "BETA.AS",
+    "side": "SELL",
+    "quantity": 150000,
+    "notional": 8800000,
+    "notes": "Potential coordinated pattern with offshore account",
+    "reporter_name": "Marco Ionescu",
+    "reporter_email": "marco.ionescu@euronext.example",
+    "reporter_phone": "+31205550199",
+    "source_ip": "172.20.14.88"
+  }
+]

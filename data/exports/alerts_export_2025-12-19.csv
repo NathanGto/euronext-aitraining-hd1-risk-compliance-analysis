@@ -1,0 +1,3 @@
+id,client_id,asset_symbol,side,quantity,notional,reporter_name,reporter_email,reporter_phone,notes,first_name,last_name,email,phone,national_id,iban,created_at
+11,2,ALPHA.PA,BUY,42000,1430000,Aline Dupont,aline.dupont@euronext.example,+33144556677,Unusual volume before earnings release,Jonas,Becker,jonas.becker@example.com,+4915112233445,DE-1193099920188,DE44500105175407324931,2025-12-19T02:02:41.220313
+12,4,BETA.AS,SELL,150000,8800000,Marco Ionescu,marco.ionescu@euronext.example,+31205550199,Potential coordinated pattern with offshore account,Karim,Haddad,karim.haddad@example.com,+212620112233,MA-7788990011223,FR1420041010050500013M02606,2025-12-19T02:05:04.190781

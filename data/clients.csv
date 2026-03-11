@@ -1,0 +1,5 @@
+id,first_name,last_name,email,phone,dob,national_id,iban,risk_country,pep_flag
+1,Elena,Martin,elena.martin@example.com,+33610223344,1987-01-19,FR-2870119958211,FR7630006000011234567890189,FR,0
+2,Jonas,Becker,jonas.becker@example.com,+4915112233445,1979-05-30,DE-1193099920188,DE44500105175407324931,DE,1
+3,Marta,Rossi,marta.rossi@example.com,+393471223344,1992-12-11,IT-6544399220100,IT60X0542811101000000123456,IT,0
+4,Karim,Haddad,karim.haddad@example.com,+212620112233,1983-07-09,MA-7788990011223,FR1420041010050500013M02606,MA,1
